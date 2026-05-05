@@ -1,2 +1,2 @@
-# Castle-Hill---Studio-All-Hands-May-2026
+# castle-hill-allhands
 Castle Hill All Hands meeting - current state of the studio
